@@ -3,8 +3,8 @@
 Clone Godot repository then
 
 ```
-git checkout c51ff06e8 # 4.8-beta-3
-git switch -c 4.8-beta-3-threaded-voxel-gi
+git checkout 7c97c2977 # 4.8-rc1
+git switch -c 4.8-rc-1-threaded-voxel-gi
 git remote add TitanNano https://github.com/TitanNano/godot
 git fetch TitanNano
 ```
@@ -12,7 +12,8 @@ git fetch TitanNano
 Cherry-pick in order commits from the original [MR](https://github.com/godotengine/godot/compare/master...TitanNano:godot:jovan/voxel_gi_sub_thread_bake)
 
 ```
-# Do not copy/past directly, check for the right commits in the original PR
+# Do not copy/past directly, check for the right commits in the original PR here:
+# https://github.com/godotengine/godot/pull/116833/commits
 
 git cherry-pick 7285ca00e7eb7a8c456cb48c964d31eeaef04a64
 git cherry-pick f448d3961d41fae08cd83c4ba528ef89badc770a
