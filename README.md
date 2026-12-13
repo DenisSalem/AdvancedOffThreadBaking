@@ -3,8 +3,8 @@
 Clone Godot repository then
 
 ```
-git checkout 7c97c2977 # 4.8-rc1
-git switch -c 4.8-rc-1-threaded-voxel-gi
+git checkout 4.8
+git switch -c 4.8-threaded-voxel-gi
 git remote add TitanNano https://github.com/TitanNano/godot
 git fetch TitanNano
 ```
